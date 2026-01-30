@@ -6,4 +6,9 @@ a=19
 is_young = True
 vote = a>=18 and is_young
 print(vote)
- 
+print('krishna')
+print('krishna')
+print('krishna')
+print('krishna')
+print('krishna')
+print('krishna')
